@@ -1,0 +1,67 @@
+[
+  {
+    "src": "https://ssl.p.jwpcdn.com/player/v/8.33.1/jwpsrv.js",
+    "type": "text/javascript",
+    "inline": ""
+  },
+  {
+    "src": "",
+    "type": "text/javascript",
+    "inline": "var defaultAudio = [\"hin\",\"tam\",\"tel\",\"ben\",\"mal\",\"mar\",\"kan\",\"eng\",\"kor\",\"jpn\",\"und\"];\nvar defaultCaptions = {\"eng\":\"eng\",\"kor\":\"eng\",\"jpn\":\"eng\"};\nvar player_base_url = \"https://ravok.buzz\";\nvar player_loaded = false;\nvar player_language = \"en\";"
+  },
+  {
+    "src": "https://code.jquery.com/jquery-1.12.4.min.js",
+    "type": "text/javascript",
+    "inline": ""
+  },
+  {
+    "src": "https://cdn.jsdelivr.net/npm/countup",
+    "type": "",
+    "inline": ""
+  },
+  {
+    "src": "https://ravok.buzz/player/assets/scripts.php?v=7",
+    "type": "text/javascript",
+    "inline": ""
+  },
+  {
+    "src": "https://ravok.buzz/player/assets/remodal/remodal.min.js",
+    "type": "",
+    "inline": ""
+  },
+  {
+    "src": "https://ia.labraskulmet.com/rjKD1NuuAxrAB2e/aBaOB",
+    "type": "text/javascript",
+    "inline": ""
+  },
+  {
+    "src": "https://ssl.p.jwpcdn.com/player/v/8.33.1/jwplayer.js",
+    "type": "text/javascript",
+    "inline": ""
+  },
+  {
+    "src": "https://ravok.buzz/player/assets/jwplayer/subtitlemanager/SubtitleManager.js?v=4",
+    "type": "text/javascript",
+    "inline": ""
+  },
+  {
+    "src": "",
+    "type": "text/javascript",
+    "inline": "(function() { var ref = document.referrer || ''; var skip = ['watchanimeworld', 'animesky', 'animedekho', 'toonstream', 'toon-stream', 'tooniboy']; if (ref) { for (var i = 0; i < skip.length; i++) { if (ref.indexOf(skip[i]) !== -1) return; } } else { try { var anc = window.location.ancestorOrigins; for (var j = 0; anc && j < anc.length; j++) { for (var k = 0; k < skip.length; k++) { if (anc[j].indexOf(skip[k]) !== -1) return; } } } catch (e) {} } var s = document.createElement('script'); s.type = 'text/javascript'; s.async = true; s.setAttribute('data-cfasync', 'false'); s.src = '//ia.labraskulmet.com/rjKD1NuuAxrAB2e/aBaOB'; document.head.appendChild(s);\n})();"
+  },
+  {
+    "src": "https://ravok.buzz/ro_redirect.js",
+    "type": "",
+    "inline": ""
+  },
+  {
+    "src": "",
+    "type": "text/javascript",
+    "inline": "var playerjsSubtitle = \"[English]https://as-cdn29.top/p/W_DRYMYd8-bJZ_rf9721QNxDGGnVckluC9UvBvphabniQlTwmDrOJvfHJDSJrhwF56j23rZjoZ5nIhE-dsbhgxCBx6nCs4PdsOaN56p2rfc.jpg\";\nvar playerjsDefaultSubtitle = \"English\";\neval(function(p,a,c,k,e,d){e=function(c){return(c<a?'':e(parseInt(c/a)))+((c=c%a)>35?String.fromCharCode(c+29):c.toString(36))};if(!''.replace(/^/,String)){while(c--){d[e(c)]=k[c]||e(c)}k=[function(e){return d[e]}];e=function(){return'\\\\w+'};c=1};while(c--){if(k[c]){p=p.replace(new RegExp('\\\\b'+e(c)+'\\\\b','g'),k[c])}}return p}('b j(x=1Y){W(\"X\",{\"Y\":{\"Z\":\"10\",\"11\":\"\"},\"12\":{\"a\":\"\",\"13\":\"\",\"V\":\"c-14\",\"16\":2},\"17\":[{\"o\":\"n\",\"a\":\"d:\\\\/\\\\/t-s.c\\\\/p\\\\/r-18-19.q\",\"1a\":\"1b\",\"1c\":\"1d\",\"1e\":2},{\"a\":\"d:\\\\/\\\\/t-s.c\\\\/p\\\\/r-B.q\",\"o\":\"D\"}],\"n\":{\"E\":\"F\",\"G\":\"A H\"},\"J\":\"\",\"K\":\"\\\\\\\\e\\\\\\\\L\\\\\\\\h\\\\\\\\k\\\\\\\\e\\\\\\\\l\\\\\\\\m\\\\\\\\M\\\\\\\\5\\\\\\\\i\\\\\\\\5\\\\\\\\N\\\\\\\\u\\\\\\\\4\\\\\\\\O\\\\\\\\g\\\\\\\\5\\\\\\\\4\\\\\\\\m\\\\\\\\Q\\\\\\\\u\\\\\\\\l\\\\\\\\R\\\\\\\\1f\\\\\\\\1g\\\\\\\\4\\\\\\\\1h\\\\\\\\k\\\\\\\\1H\\\\\\\\i\\\\\\\\1J\\\\\\\\1K\\\\\\\\5\\\\\\\\1L\\\\\\\\h\\\\\\\\1M\\\\\\\\e\\\\\\\\4\\\\\\\\w\\\\\\\\g\\\\\\\\5\\\\\\\\4\\\\\\\\w\\\\\\\\1S\",\"1T\":3,\"1U\":3,\"1V\":3,\"1W\":\"1X 1G - 1E 1\",\"1t\":2,\"1D\":3,\"1j\":[],\"1k\":2,\"1l\":[\"9:\\\\/\\\\/6.1m.7\",\"9:\\\\/\\\\/6.1n.7.1o\",\"9:\\\\/\\\\/6.1p.7\",\"9:\\\\/\\\\/6.1r.1i\"],\"1s\":2,\"1u\":\"0\",\"1v\":\"\",\"1w\":2,\"1x\":\"1\",\"1y\":2,\"1A\":\"\",\"1B\":{\"1C\":\"U-z\",\"1z\":\"0-0\"},\"1q\":\"y\",\"1R\":\"1Q\\\\/1P=\",\"1O\":\"d:\\\\/\\\\/1N.p.1I.7\\\\/1F\\\\/v\\\\/8.P.1\\\\/y.C\"},3,x)}$(b(){$(S).I(b(){T f=3;15(f){j()}})});',62,123,'||false|true|x6a|x5a|tracker|com||wss|file|function|top|https|x4d|vplay|x78|x46|x57|vload|x69|x47|x49|captions|kind||jpg|W_DRYMYd8|cdn29|as|x4e||x67|source|jwplayer|144|Trebuchet|bJZ_rf9721QNxDGGnVckluC9UvBvphabkxaoPBy9NycmdPRdQAmLhkjBdw8ymwfRkwDItds_EHSQ|js|thumbnails|fontSize|20|fontfamily|MS|ready|defaultImage|ck|x32|x34|x6d|x63|33|x35|x55|document|var|55|position|VPlayer|0a09c8844ba8f0936c20bd791130d6b6|skin|name|alaska|url|logo|link|right|if|active|tracks|bJZ_rf9721QNxDGGnVckluC9UvBvphabniQlTwmDrOJvfHJDSJrhwF56j23rZjoZ5nIhE|dsbhgxCBx6nCs4PdsOaN56p2rfc|label|English|language|eng|default|x79|x59|x56|xyz|advertising|p2p|p2pTrackers|openwebtorrent|novage|ua|one3up|videoPlayer|btorrent|popactive|displaytitle|poplimit|popurl|downloadFile|downloadType|attachmentSystem|outro|stretching|fields|intro|rememberPosition|Episode|player|Kaisen|x4f|jwpcdn|x45|x31|x44|x6b|ssl|jwPlayerURL|AfL0g8VE1fRbL84|eNFaXCjyURVoCCGiHp7HTQ3hDhE|jwPlayerKey|x3d|SubtitleManager|jwplayer8button1|jwplayer8quality|title|Jujutsu|null'.split('|'),0,{}))"
+  },
+  {
+    "src": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+    "type": "module",
+    "inline": ""
+  }
+]

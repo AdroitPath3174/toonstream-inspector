@@ -1,0 +1,24 @@
+{
+  "name": "toonstream-inspector",
+  "version": "1.0.0",
+  "description": "Toonstream Player Inspector",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AdroitPath3174/toonstream-inspector.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/AdroitPath3174/toonstream-inspector/issues"
+  },
+  "homepage": "https://github.com/AdroitPath3174/toonstream-inspector#readme",
+  "dependencies": {
+    "playwright": "^1.65.2"
+  }
+}

@@ -1,0 +1,78 @@
+[
+  {
+    "url": "https://ravok.buzz/player/assets/remodal/remodal.min.js",
+    "filename": "script-0.js"
+  },
+  {
+    "url": "https://cdn.jsdelivr.net/npm/countup",
+    "filename": "script-1.js"
+  },
+  {
+    "url": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+    "filename": "script-2.js"
+  },
+  {
+    "url": "https://code.jquery.com/jquery-1.12.4.min.js",
+    "filename": "script-3.js"
+  },
+  {
+    "url": "https://ravok.buzz/player/assets/scripts.php?v=7",
+    "filename": "script-4.js"
+  },
+  {
+    "url": "https://ravok.buzz/ro_redirect.js",
+    "filename": "script-5.js"
+  },
+  {
+    "url": "https://ravok.buzz/player/timestamp-overrides/0a09c8844ba8f0936c20bd791130d6b6.json?_=1796920856797",
+    "filename": "script-6.js"
+  },
+  {
+    "url": "https://ssl.p.jwpcdn.com/player/v/8.33.1/jwplayer.js",
+    "filename": "script-7.js"
+  },
+  {
+    "url": "https://ravok.buzz/player/assets/jwplayer/subtitlemanager/SubtitleManager.js?v=4",
+    "filename": "script-8.js"
+  },
+  {
+    "url": "https://ssl.p.jwpcdn.com/player/v/8.33.1/jwpsrv.js",
+    "filename": "script-9.js"
+  },
+  {
+    "url": "https://ssl.p.jwpcdn.com/player/v/8.33.1/jwplayer.core.controls.js",
+    "filename": "script-10.js"
+  },
+  {
+    "url": "https://ssl.p.jwpcdn.com/player/v/8.33.1/provider.hlsjs.js",
+    "filename": "script-11.js"
+  },
+  {
+    "url": "https://ssl.p.jwpcdn.com/player/v/8.33.1/polyfills.webvtt.js",
+    "filename": "script-12.js"
+  },
+  {
+    "url": "https://as-cdn27.top/p/W_DRYMYd8-bJZ_rf9721QNxDGGnVckluC9UvBvphablywuyeQUNXisdM6C_fLsAUouwZaA4sW5xvDfmFaJpfYpmmAfeYcSNTS4BumzMZGzM.js",
+    "filename": "script-13.js"
+  },
+  {
+    "url": "https://as-cdn27.top/p/W_DRYMYd8-bJZ_rf9721QNxDGGnVckluC9UvBvphabm0-CC179BLjPr7ouubNIpzTtVtiyNXtewfMseaKqqGWw.js",
+    "filename": "script-14.js"
+  },
+  {
+    "url": "https://as-cdn30.top/p/W_DRYMYd8-bJZ_rf9721QNxDGGnVckluC9UvBvphablywuyeQUNXisdM6C_fLsAUzdy5JscBIfsVBZv-ffdiGpRPAPVf_WKilRt_ZVcDxWc.js",
+    "filename": "script-15.js"
+  },
+  {
+    "url": "https://as-cdn28.top/p/W_DRYMYd8-bJZ_rf9721QNxDGGnVckluC9UvBvphablywuyeQUNXisdM6C_fLsAUjAzzyYV3ALAvjO71ME0lmTojfQaLkMUdfi3VgcNhmhI.js",
+    "filename": "script-16.js"
+  },
+  {
+    "url": "https://as-cdn31.top/p/W_DRYMYd8-bJZ_rf9721QNxDGGnVckluC9UvBvphablywuyeQUNXisdM6C_fLsAU-xm6jcl3FY5WBDcrJAkYxwhZw26OtJCEL9lTpnTC3JA.js",
+    "filename": "script-17.js"
+  },
+  {
+    "url": "https://as-cdn29.top/p/W_DRYMYd8-bJZ_rf9721QNxDGGnVckluC9UvBvphablywuyeQUNXisdM6C_fLsAUeHMTMkSPTDkrN2jhS8m1x0iBQ3RyLujhmlJFniQ3Ntk.js",
+    "filename": "script-18.js"
+  }
+]

@@ -1,0 +1,662 @@
+[
+  {
+    "type": "request",
+    "url": "https://ravok.buzz/video/0a09c8844ba8f0936c20bd791130d6b6",
+    "resource": "document"
+  },
+  {
+    "type": "response",
+    "url": "https://ravok.buzz/video/0a09c8844ba8f0936c20bd791130d6b6",
+    "status": 200
+  },
+  {
+    "type": "request",
+    "url": "https://code.jquery.com/jquery-1.12.4.min.js",
+    "resource": "script"
+  },
+  {
+    "type": "request",
+    "url": "https://cdn.jsdelivr.net/npm/countup",
+    "resource": "script"
+  },
+  {
+    "type": "request",
+    "url": "https://ravok.buzz/player/assets/scripts.php?v=7",
+    "resource": "script"
+  },
+  {
+    "type": "request",
+    "url": "https://ravok.buzz/player/assets/remodal/remodal.min.js",
+    "resource": "script"
+  },
+  {
+    "type": "request",
+    "url": "https://ravok.buzz/player/assets/remodal/remodal-default-theme.css",
+    "resource": "stylesheet"
+  },
+  {
+    "type": "request",
+    "url": "https://ravok.buzz/player/assets/remodal/remodal.css",
+    "resource": "stylesheet"
+  },
+  {
+    "type": "request",
+    "url": "https://maxcdn.bootstrapcdn.com/font-awesome/latest/css/font-awesome.min.css",
+    "resource": "stylesheet"
+  },
+  {
+    "type": "request",
+    "url": "https://ravok.buzz/ro_redirect.js",
+    "resource": "script"
+  },
+  {
+    "type": "request",
+    "url": "https://ravok.buzz/player/assets/jwplayer/subtitlemanager/close.png",
+    "resource": "image"
+  },
+  {
+    "type": "request",
+    "url": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+    "resource": "script"
+  },
+  {
+    "type": "response",
+    "url": "https://ravok.buzz/player/assets/remodal/remodal-default-theme.css",
+    "status": 200
+  },
+  {
+    "type": "response",
+    "url": "https://ravok.buzz/player/assets/remodal/remodal.css",
+    "status": 200
+  },
+  {
+    "type": "response",
+    "url": "https://ravok.buzz/player/assets/jwplayer/subtitlemanager/close.png",
+    "status": 200
+  },
+  {
+    "type": "response",
+    "url": "https://ravok.buzz/ro_redirect.js",
+    "status": 200
+  },
+  {
+    "type": "response",
+    "url": "https://ravok.buzz/player/assets/remodal/remodal.min.js",
+    "status": 200
+  },
+  {
+    "type": "response",
+    "url": "https://maxcdn.bootstrapcdn.com/font-awesome/latest/css/font-awesome.min.css",
+    "status": 200
+  },
+  {
+    "type": "response",
+    "url": "https://cdn.jsdelivr.net/npm/countup",
+    "status": 200
+  },
+  {
+    "type": "response",
+    "url": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+    "status": 200
+  },
+  {
+    "type": "response",
+    "url": "https://code.jquery.com/jquery-1.12.4.min.js",
+    "status": 200
+  },
+  {
+    "type": "response",
+    "url": "https://ravok.buzz/player/assets/scripts.php?v=7",
+    "status": 200
+  },
+  {
+    "type": "request",
+    "url": "https://ia.labraskulmet.com/rjKD1NuuAxrAB2e/aBaOB",
+    "resource": "script"
+  },
+  {
+    "type": "request",
+    "url": "https://ravok.buzz/player/assets/images/loading.svg",
+    "resource": "image"
+  },
+  {
+    "type": "request",
+    "url": "https://ravok.buzz/player/timestamp-overrides/0a09c8844ba8f0936c20bd791130d6b6.json?_=1796920566843",
+    "resource": "xhr"
+  },
+  {
+    "type": "response",
+    "url": "https://ravok.buzz/player/assets/images/loading.svg",
+    "status": 200
+  },
+  {
+    "type": "response",
+    "url": "https://ravok.buzz/player/timestamp-overrides/0a09c8844ba8f0936c20bd791130d6b6.json?_=1796920566843",
+    "status": 404
+  },
+  {
+    "type": "request",
+    "url": "https://ravok.buzz/player/index.php?data=0a09c8844ba8f0936c20bd791130d6b6&do=getVideo",
+    "resource": "xhr"
+  },
+  {
+    "type": "request",
+    "url": "https://ravok.buzz/cdn-cgi/rum?",
+    "resource": "xhr"
+  },
+  {
+    "type": "response",
+    "url": "https://ravok.buzz/cdn-cgi/rum?",
+    "status": 204
+  },
+  {
+    "type": "response",
+    "url": "https://ravok.buzz/player/index.php?data=0a09c8844ba8f0936c20bd791130d6b6&do=getVideo",
+    "status": 200
+  },
+  {
+    "type": "request",
+    "url": "https://ssl.p.jwpcdn.com/player/v/8.33.1/jwplayer.js",
+    "resource": "script"
+  },
+  {
+    "type": "response",
+    "url": "https://ssl.p.jwpcdn.com/player/v/8.33.1/jwplayer.js",
+    "status": 200
+  },
+  {
+    "type": "request",
+    "url": "https://ravok.buzz/player/assets/jwplayer/subtitlemanager/SubtitleManager.css",
+    "resource": "stylesheet"
+  },
+  {
+    "type": "response",
+    "url": "https://ravok.buzz/player/assets/jwplayer/subtitlemanager/SubtitleManager.css",
+    "status": 200
+  },
+  {
+    "type": "request",
+    "url": "https://ravok.buzz/player/assets/jwplayer/subtitlemanager/SubtitleManager.js?v=4",
+    "resource": "script"
+  },
+  {
+    "type": "response",
+    "url": "https://ravok.buzz/player/assets/jwplayer/subtitlemanager/SubtitleManager.js?v=4",
+    "status": 200
+  },
+  {
+    "type": "request",
+    "url": "https://ssl.p.jwpcdn.com/player/v/8.33.1/jwpsrv.js",
+    "resource": "script"
+  },
+  {
+    "type": "request",
+    "url": "https://ssl.p.jwpcdn.com/player/v/8.33.1/jwplayer.core.controls.js",
+    "resource": "script"
+  },
+  {
+    "type": "request",
+    "url": "https://ssl.p.jwpcdn.com/player/v/8.33.1/provider.hlsjs.js",
+    "resource": "script"
+  },
+  {
+    "type": "response",
+    "url": "https://ssl.p.jwpcdn.com/player/v/8.33.1/jwpsrv.js",
+    "status": 200
+  },
+  {
+    "type": "response",
+    "url": "https://ssl.p.jwpcdn.com/player/v/8.33.1/jwplayer.core.controls.js",
+    "status": 200
+  },
+  {
+    "type": "response",
+    "url": "https://ssl.p.jwpcdn.com/player/v/8.33.1/provider.hlsjs.js",
+    "status": 200
+  },
+  {
+    "type": "request",
+    "url": "https://as-cdn29.top/p/W_DRYMYd8-bJZ_rf9721QNxDGGnVckluC9UvBvphabniQlTwmDrOJvfHJDSJrhwF56j23rZjoZ5nIhE-dsbhgxCBx6nCs4PdsOaN56p2rfc.jpg",
+    "resource": "xhr"
+  },
+  {
+    "type": "request",
+    "url": "https://ssl.p.jwpcdn.com/player/v/8.33.1/polyfills.webvtt.js",
+    "resource": "script"
+  },
+  {
+    "type": "request",
+    "url": "https://as-cdn29.top/p/W_DRYMYd8-bJZ_rf9721QNxDGGnVckluC9UvBvphabkxaoPBy9NycmdPRdQAmLhkjBdw8ymwfRkwDItds_EHSQ.jpg",
+    "resource": "xhr"
+  },
+  {
+    "type": "request",
+    "url": "https://ravok.buzz/player/assets/jwplayer/subtitlemanager/subtitle-settings.svg",
+    "resource": "image"
+  },
+  {
+    "type": "request",
+    "url": "https://ravok.buzz/player/assets/normalize.css",
+    "resource": "stylesheet"
+  },
+  {
+    "type": "request",
+    "url": "https://as-cdn27.top/p/W_DRYMYd8-bJZ_rf9721QNxDGGnVckluC9UvBvphabkxaoPBy9NycmdPRdQAmLhkuvSoThbWSItMZzTazPuR_A.jpg",
+    "resource": "image"
+  },
+  {
+    "type": "response",
+    "url": "https://ssl.p.jwpcdn.com/player/v/8.33.1/polyfills.webvtt.js",
+    "status": 200
+  },
+  {
+    "type": "response",
+    "url": "https://as-cdn29.top/p/W_DRYMYd8-bJZ_rf9721QNxDGGnVckluC9UvBvphabniQlTwmDrOJvfHJDSJrhwF56j23rZjoZ5nIhE-dsbhgxCBx6nCs4PdsOaN56p2rfc.jpg",
+    "status": 200
+  },
+  {
+    "type": "response",
+    "url": "https://ravok.buzz/player/assets/jwplayer/subtitlemanager/subtitle-settings.svg",
+    "status": 200
+  },
+  {
+    "type": "response",
+    "url": "https://ravok.buzz/player/assets/normalize.css",
+    "status": 200
+  },
+  {
+    "type": "request",
+    "url": "blob:https://ravok.buzz/39d9a8f6-a411-45fb-a51f-9628a672815d",
+    "resource": "media"
+  },
+  {
+    "type": "response",
+    "url": "blob:https://ravok.buzz/39d9a8f6-a411-45fb-a51f-9628a672815d",
+    "status": 206
+  },
+  {
+    "type": "request",
+    "url": "https://ravok.buzz/player/assets/style.css",
+    "resource": "stylesheet"
+  },
+  {
+    "type": "response",
+    "url": "https://ravok.buzz/player/assets/style.css",
+    "status": 200
+  },
+  {
+    "type": "request",
+    "url": "https://ravok.buzz/cdn/hls/332df7c320fcf52fede407544da996a9/master.m3u8?md5=F8MADO3s8EbIn9_OB69rrQ&expires=1796927767",
+    "resource": "xhr"
+  },
+  {
+    "type": "request",
+    "url": "https://ravok.buzz/player/assets/jwplayer/icons/10-prev.svg",
+    "resource": "image"
+  },
+  {
+    "type": "request",
+    "url": "https://ravok.buzz/player/assets/jwplayer/icons/10-next.svg",
+    "resource": "image"
+  },
+  {
+    "type": "response",
+    "url": "https://ravok.buzz/player/assets/jwplayer/icons/10-prev.svg",
+    "status": 200
+  },
+  {
+    "type": "response",
+    "url": "https://ravok.buzz/player/assets/jwplayer/icons/10-next.svg",
+    "status": 200
+  },
+  {
+    "type": "response",
+    "url": "https://as-cdn29.top/p/W_DRYMYd8-bJZ_rf9721QNxDGGnVckluC9UvBvphabkxaoPBy9NycmdPRdQAmLhkjBdw8ymwfRkwDItds_EHSQ.jpg",
+    "status": 200
+  },
+  {
+    "type": "response",
+    "url": "https://as-cdn27.top/p/W_DRYMYd8-bJZ_rf9721QNxDGGnVckluC9UvBvphabkxaoPBy9NycmdPRdQAmLhkuvSoThbWSItMZzTazPuR_A.jpg",
+    "status": 200
+  },
+  {
+    "type": "request",
+    "url": "https://as-cdn29.top/p/W_DRYMYd8-bJZ_rf9721QNxDGGnVckluC9UvBvphabkxaoPBy9NycmdPRdQAmLhk9yalu6xMqV4fIGL9gxZHWw.jpg",
+    "resource": "image"
+  },
+  {
+    "type": "response",
+    "url": "https://ravok.buzz/cdn/hls/332df7c320fcf52fede407544da996a9/master.m3u8?md5=F8MADO3s8EbIn9_OB69rrQ&expires=1796927767",
+    "status": 200
+  },
+  {
+    "type": "request",
+    "url": "https://ravok.buzz/hls/c3pGV1Y3ZlpORnI2Y3k2NDRFcVF0a2hUZ1htY3JYd3hVdG9ETlYxNnd2emwxUVBFUDZJZ2dDZk5mbnBUZmNLTEsyVDlSU1l0WllKTDZXSVE0RElQaFB0eDJEQkQycEl2QUl6alRlVmdZZURlczZPaXpYM2VnL2FpTkJZTllQc3VpZHErdVlla25JU1hUUDF3bVhBWVZVUEExNUhkR2lqS3oySk9veHZBUFR5WTV6ODdCamwrSExhSXBjN0VmTTRybDl4cjh6VXg1cU1icXQ3MysxQmszM3lKNm1UYSt6VzV2K09oanI2czYwc3ZvTWJyRTNKYStkYjFaYTdaR0FjbHVUcW56Y2hTUVlZUGZQeXQ5d0xGSzFTNWR5VkNQa05JQ3ZoR2Q5N2U5dk09",
+    "resource": "xhr"
+  },
+  {
+    "type": "request",
+    "url": "https://ravok.buzz/hls/c3pGV1Y3ZlpORnI2Y3k2NDRFcVF0a2hUZ1htY3JYd3hVdG9ETlYxNnd2emwxUVBFUDZJZ2dDZk5mbnBUZmNLTC9OVVQ0djd1TUltdiswQnZGNnJuOWtVdkl1NHZVUmpuUXRKKzRsTGNielY5VHNCaWN4TVRTNzVOR09STkl1NFovRmZRVTV3eXNtRU82b2cvYmF4QXFBVnRGcmJhYUpUTmN2ZTBGaG5rNUFLa3hoNHdMRmMwek1mNEJWNXJET2RJNXo2M25zQ3M5Y015YTFrVFBUT2d4a2JzdFJsWHhnK3V5bEVYTzhGbjdRNlNLeU13NEhxc1dqWkdXd2l2YlBjakZ2dC9zbGFxMExSbmYraDRTT2Uyd1dHb2cxWVRvM083NnBlc2V0L0ZqeGM9",
+    "resource": "xhr"
+  },
+  {
+    "type": "request",
+    "url": "https://prd.jwpltx.com/v1/jwplayer6/ping.gif?h=1305645384&e=cpt&n=7116304084994153&aid=I9GYCF3cEeOTIBIxOQfUww&amp=0&at=1&c=-1&ccp=0&cp=0&d=1&eb=1&ed=2&emi=1w8qrbl1axtl&i=0&lid=1pg1pilniwul&lsa=set&mt=0&pbd=1&pbr=1&pgi=1tx33gz6lsj4&ph=0&pii=0&pl=720&plc=1&pli=cdxf421s5ake&pp=hlsjs&prc=1&ps=3&pss=1&pt=stream&pu=https%3A%2F%2Fravok.buzz%2Fvideo%2F0a09c8844ba8f0936c20bd791130d6b6&pv=8.33.1&pyc=0&s=0&sdk=0&stc=1&stpe=0&t=Jujutsu%20Kaisen%20-%20Episode%201&tv=4.0.3&vb=1&vi=1&vl=90&wd=1280&sa=1796920568735",
+    "resource": "image"
+  },
+  {
+    "type": "response",
+    "url": "https://as-cdn29.top/p/W_DRYMYd8-bJZ_rf9721QNxDGGnVckluC9UvBvphabkxaoPBy9NycmdPRdQAmLhk9yalu6xMqV4fIGL9gxZHWw.jpg",
+    "status": 200
+  },
+  {
+    "type": "request",
+    "url": "https://ravok.buzz/player/assets/jwplayer/icons/audio2.svg",
+    "resource": "image"
+  },
+  {
+    "type": "response",
+    "url": "https://ravok.buzz/player/assets/jwplayer/icons/audio2.svg",
+    "status": 200
+  },
+  {
+    "type": "response",
+    "url": "https://prd.jwpltx.com/v1/jwplayer6/ping.gif?h=1305645384&e=cpt&n=7116304084994153&aid=I9GYCF3cEeOTIBIxOQfUww&amp=0&at=1&c=-1&ccp=0&cp=0&d=1&eb=1&ed=2&emi=1w8qrbl1axtl&i=0&lid=1pg1pilniwul&lsa=set&mt=0&pbd=1&pbr=1&pgi=1tx33gz6lsj4&ph=0&pii=0&pl=720&plc=1&pli=cdxf421s5ake&pp=hlsjs&prc=1&ps=3&pss=1&pt=stream&pu=https%3A%2F%2Fravok.buzz%2Fvideo%2F0a09c8844ba8f0936c20bd791130d6b6&pv=8.33.1&pyc=0&s=0&sdk=0&stc=1&stpe=0&t=Jujutsu%20Kaisen%20-%20Episode%201&tv=4.0.3&vb=1&vi=1&vl=90&wd=1280&sa=1796920568735",
+    "status": 204
+  },
+  {
+    "type": "response",
+    "url": "https://ravok.buzz/hls/c3pGV1Y3ZlpORnI2Y3k2NDRFcVF0a2hUZ1htY3JYd3hVdG9ETlYxNnd2emwxUVBFUDZJZ2dDZk5mbnBUZmNLTEsyVDlSU1l0WllKTDZXSVE0RElQaFB0eDJEQkQycEl2QUl6alRlVmdZZURlczZPaXpYM2VnL2FpTkJZTllQc3VpZHErdVlla25JU1hUUDF3bVhBWVZVUEExNUhkR2lqS3oySk9veHZBUFR5WTV6ODdCamwrSExhSXBjN0VmTTRybDl4cjh6VXg1cU1icXQ3MysxQmszM3lKNm1UYSt6VzV2K09oanI2czYwc3ZvTWJyRTNKYStkYjFaYTdaR0FjbHVUcW56Y2hTUVlZUGZQeXQ5d0xGSzFTNWR5VkNQa05JQ3ZoR2Q5N2U5dk09",
+    "status": 200
+  },
+  {
+    "type": "response",
+    "url": "https://ravok.buzz/hls/c3pGV1Y3ZlpORnI2Y3k2NDRFcVF0a2hUZ1htY3JYd3hVdG9ETlYxNnd2emwxUVBFUDZJZ2dDZk5mbnBUZmNLTC9OVVQ0djd1TUltdiswQnZGNnJuOWtVdkl1NHZVUmpuUXRKKzRsTGNielY5VHNCaWN4TVRTNzVOR09STkl1NFovRmZRVTV3eXNtRU82b2cvYmF4QXFBVnRGcmJhYUpUTmN2ZTBGaG5rNUFLa3hoNHdMRmMwek1mNEJWNXJET2RJNXo2M25zQ3M5Y015YTFrVFBUT2d4a2JzdFJsWHhnK3V5bEVYTzhGbjdRNlNLeU13NEhxc1dqWkdXd2l2YlBjakZ2dC9zbGFxMExSbmYraDRTT2Uyd1dHb2cxWVRvM083NnBlc2V0L0ZqeGM9",
+    "status": 200
+  },
+  {
+    "type": "request",
+    "url": "https://as-cdn27.top/p/W_DRYMYd8-bJZ_rf9721QNxDGGnVckluC9UvBvphablywuyeQUNXisdM6C_fLsAUouwZaA4sW5xvDfmFaJpfYpmmAfeYcSNTS4BumzMZGzM.js",
+    "resource": "xhr"
+  },
+  {
+    "type": "request",
+    "url": "https://as-cdn27.top/p/W_DRYMYd8-bJZ_rf9721QNxDGGnVckluC9UvBvphabm0-CC179BLjPr7ouubNIpzTtVtiyNXtewfMseaKqqGWw.js",
+    "resource": "xhr"
+  },
+  {
+    "type": "response",
+    "url": "https://as-cdn27.top/p/W_DRYMYd8-bJZ_rf9721QNxDGGnVckluC9UvBvphablywuyeQUNXisdM6C_fLsAUouwZaA4sW5xvDfmFaJpfYpmmAfeYcSNTS4BumzMZGzM.js",
+    "status": 200
+  },
+  {
+    "type": "response",
+    "url": "https://as-cdn27.top/p/W_DRYMYd8-bJZ_rf9721QNxDGGnVckluC9UvBvphabm0-CC179BLjPr7ouubNIpzTtVtiyNXtewfMseaKqqGWw.js",
+    "status": 200
+  },
+  {
+    "type": "request",
+    "url": "blob:https://ravok.buzz/3be7dd93-85db-4e72-b279-b6c11477d77f",
+    "resource": "script"
+  },
+  {
+    "type": "request",
+    "url": "blob:https://ravok.buzz/8c7568ee-f0d7-4262-ba4c-393a912de0f4",
+    "resource": "script"
+  },
+  {
+    "type": "response",
+    "url": "blob:https://ravok.buzz/3be7dd93-85db-4e72-b279-b6c11477d77f",
+    "status": 200
+  },
+  {
+    "type": "response",
+    "url": "blob:https://ravok.buzz/8c7568ee-f0d7-4262-ba4c-393a912de0f4",
+    "status": 200
+  },
+  {
+    "type": "request",
+    "url": "https://ravok.buzz/hls/c3pGV1Y3ZlpORnI2Y3k2NDRFcVF0a2hUZ1htY3JYd3hVdG9ETlYxNnd2emwxUVBFUDZJZ2dDZk5mbnBUZmNLTElzcXJHd0lUQkp6UTlXdTlTR05hNlEweVZoUDNaVE1mY3RkdGx2aC9lMmFvd3RkMFlsNlFvNEU5YjNQUjJkemZUTkRVSHMvQ0l2U004UkRndldGWkpIK2NKaTd6Wldhc1NzWWJaKzM1QVIxd0hwa0lFc0VHa2dWWWZ3eFQ4M3FNajFwQWlFZjB5RmcwZEhIMEJMYlh6L0FjeW95Q2F3U2J6alhyc2VOUG1pczc1MmpKb1I3djB5d0s5RWxieXVDMlN1d0VMM1lFVXhNSWx1S0wzNGJKRGxwTWdvOHA2SkNpMmxpejRzZERteGM9",
+    "resource": "xhr"
+  },
+  {
+    "type": "request",
+    "url": "https://as-cdn28.top/p/W_DRYMYd8-bJZ_rf9721QNxDGGnVckluC9UvBvphabm0-CC179BLjPr7ouubNIpz_bGo_dU_H7-YIO4yJAkFwg.css",
+    "resource": "xhr"
+  },
+  {
+    "type": "request",
+    "url": "https://ravok.buzz/hls/c3pGV1Y3ZlpORnI2Y3k2NDRFcVF0a2hUZ1htY3JYd3hVdG9ETlYxNnd2emwxUVBFUDZJZ2dDZk5mbnBUZmNLTC9OVVQ0djd1TUltdiswQnZGNnJuOWtVdkl1NHZVUmpuUXRKKzRsTGNielY5VHNCaWN4TVRTNzVOR09STkl1NFovRmZRVTV3eXNtRU82b2cvYmF4QXFBVnRGcmJhYUpUTmN2ZTBGaG5rNUFKM1hlREQxQk52VkpGTjJVRWVHaGEwZ1NHcU04T3JVeVkycm5CMDlNN2tobUNtZm01Mmc0QktlSll2RENhK0xDOXVYcjBJY3Y2MmFiMEZVMmNNMnkzQ3g4b1g2M2JQR01IWVQ1RDVCeGhVZ1pKODhCU2NaVmFxS3c2aEw1RDZabFk9",
+    "resource": "xhr"
+  },
+  {
+    "type": "request",
+    "url": "https://prd.jwpltx.com/v1/jwplayer6/ping.gif?h=-169645868&e=s&n=4593227216063046&aid=I9GYCF3cEeOTIBIxOQfUww&amp=0&at=1&c=-1&ccp=0&cp=0&d=1&eb=1&ed=2&emi=1w8qrbl1axtl&i=0&lid=1pg1pilniwul&lsa=set&mt=0&pbd=1&pbr=1&pgi=1tx33gz6lsj4&ph=0&pii=0&pl=720&plc=1&pli=cdxf421s5ake&pp=hlsjs&ppm=VOD&prc=1&ps=3&pss=1&pt=stream&pu=https%3A%2F%2Fravok.buzz%2Fvideo%2F0a09c8844ba8f0936c20bd791130d6b6&pv=8.33.1&pyc=1&s=0&sdk=0&stc=1&stpe=0&t=Jujutsu%20Kaisen%20-%20Episode%201&tv=4.0.3&vb=1&vi=1&vl=90&wd=1280&abm=1&bwe=500&cae=0&cct=1&ch=2&cdid=player&drm=0&ff=1800&fsm=0&l=4&lng=en&mk=hls&mu=https%3A%2F%2Fravok.buzz%2Fcdn%2Fhls%2F332df7c320fcf52fede407544da996a9%2Fmaster.m3u8%3Fmd5%3DF8MADO3s8EbIn9_OB69rrQ%26expires%3D1796927767&pcp=0&pd=3&pdr=&plng=en&pni=1&pr=2&q=32&qcr=initial%20choice&sbr=276&sp=0&strt=1800&tb=2&tt=1&vd=1435&vh=360&vs=5&vw=640&sa=1796920570148",
+    "resource": "image"
+  },
+  {
+    "type": "request",
+    "url": "https://as-cdn27.top/p/W_DRYMYd8-bJZ_rf9721QNxDGGnVckluC9UvBvphabkxaoPBy9NycmdPRdQAmLhkuvSoThbWSItMZzTazPuR_A.jpg",
+    "resource": "other"
+  },
+  {
+    "type": "response",
+    "url": "https://as-cdn27.top/p/W_DRYMYd8-bJZ_rf9721QNxDGGnVckluC9UvBvphabkxaoPBy9NycmdPRdQAmLhkuvSoThbWSItMZzTazPuR_A.jpg",
+    "status": 200
+  },
+  {
+    "type": "response",
+    "url": "https://prd.jwpltx.com/v1/jwplayer6/ping.gif?h=-169645868&e=s&n=4593227216063046&aid=I9GYCF3cEeOTIBIxOQfUww&amp=0&at=1&c=-1&ccp=0&cp=0&d=1&eb=1&ed=2&emi=1w8qrbl1axtl&i=0&lid=1pg1pilniwul&lsa=set&mt=0&pbd=1&pbr=1&pgi=1tx33gz6lsj4&ph=0&pii=0&pl=720&plc=1&pli=cdxf421s5ake&pp=hlsjs&ppm=VOD&prc=1&ps=3&pss=1&pt=stream&pu=https%3A%2F%2Fravok.buzz%2Fvideo%2F0a09c8844ba8f0936c20bd791130d6b6&pv=8.33.1&pyc=1&s=0&sdk=0&stc=1&stpe=0&t=Jujutsu%20Kaisen%20-%20Episode%201&tv=4.0.3&vb=1&vi=1&vl=90&wd=1280&abm=1&bwe=500&cae=0&cct=1&ch=2&cdid=player&drm=0&ff=1800&fsm=0&l=4&lng=en&mk=hls&mu=https%3A%2F%2Fravok.buzz%2Fcdn%2Fhls%2F332df7c320fcf52fede407544da996a9%2Fmaster.m3u8%3Fmd5%3DF8MADO3s8EbIn9_OB69rrQ%26expires%3D1796927767&pcp=0&pd=3&pdr=&plng=en&pni=1&pr=2&q=32&qcr=initial%20choice&sbr=276&sp=0&strt=1800&tb=2&tt=1&vd=1435&vh=360&vs=5&vw=640&sa=1796920570148",
+    "status": 204
+  },
+  {
+    "type": "response",
+    "url": "https://ravok.buzz/hls/c3pGV1Y3ZlpORnI2Y3k2NDRFcVF0a2hUZ1htY3JYd3hVdG9ETlYxNnd2emwxUVBFUDZJZ2dDZk5mbnBUZmNLTC9OVVQ0djd1TUltdiswQnZGNnJuOWtVdkl1NHZVUmpuUXRKKzRsTGNielY5VHNCaWN4TVRTNzVOR09STkl1NFovRmZRVTV3eXNtRU82b2cvYmF4QXFBVnRGcmJhYUpUTmN2ZTBGaG5rNUFKM1hlREQxQk52VkpGTjJVRWVHaGEwZ1NHcU04T3JVeVkycm5CMDlNN2tobUNtZm01Mmc0QktlSll2RENhK0xDOXVYcjBJY3Y2MmFiMEZVMmNNMnkzQ3g4b1g2M2JQR01IWVQ1RDVCeGhVZ1pKODhCU2NaVmFxS3c2aEw1RDZabFk9",
+    "status": 200
+  },
+  {
+    "type": "response",
+    "url": "https://ravok.buzz/hls/c3pGV1Y3ZlpORnI2Y3k2NDRFcVF0a2hUZ1htY3JYd3hVdG9ETlYxNnd2emwxUVBFUDZJZ2dDZk5mbnBUZmNLTElzcXJHd0lUQkp6UTlXdTlTR05hNlEweVZoUDNaVE1mY3RkdGx2aC9lMmFvd3RkMFlsNlFvNEU5YjNQUjJkemZUTkRVSHMvQ0l2U004UkRndldGWkpIK2NKaTd6Wldhc1NzWWJaKzM1QVIxd0hwa0lFc0VHa2dWWWZ3eFQ4M3FNajFwQWlFZjB5RmcwZEhIMEJMYlh6L0FjeW95Q2F3U2J6alhyc2VOUG1pczc1MmpKb1I3djB5d0s5RWxieXVDMlN1d0VMM1lFVXhNSWx1S0wzNGJKRGxwTWdvOHA2SkNpMmxpejRzZERteGM9",
+    "status": 200
+  },
+  {
+    "type": "request",
+    "url": "https://as-cdn27.top/p/W_DRYMYd8-bJZ_rf9721QNxDGGnVckluC9UvBvphabm0-CC179BLjPr7ouubNIpz567brijv4u_3zOWo--_llg.js",
+    "resource": "xhr"
+  },
+  {
+    "type": "response",
+    "url": "https://as-cdn27.top/p/W_DRYMYd8-bJZ_rf9721QNxDGGnVckluC9UvBvphabm0-CC179BLjPr7ouubNIpz567brijv4u_3zOWo--_llg.js",
+    "status": 200
+  },
+  {
+    "type": "request",
+    "url": "https://as-cdn28.top/p/W_DRYMYd8-bJZ_rf9721QNxDGGnVckluC9UvBvphabm0-CC179BLjPr7ouubNIpzkrmm3qCkn9q6MCQpvmxiEA.css",
+    "resource": "xhr"
+  },
+  {
+    "type": "response",
+    "url": "https://as-cdn28.top/p/W_DRYMYd8-bJZ_rf9721QNxDGGnVckluC9UvBvphabm0-CC179BLjPr7ouubNIpzkrmm3qCkn9q6MCQpvmxiEA.css",
+    "status": 200
+  },
+  {
+    "type": "request",
+    "url": "https://as-cdn28.top/p/W_DRYMYd8-bJZ_rf9721QNxDGGnVckluC9UvBvphablywuyeQUNXisdM6C_fLsAUVSgBYi_ljTIrLNv9MZ4q9clzpjt4zYEz6WX0ZOAnymM.css",
+    "resource": "xhr"
+  },
+  {
+    "type": "response",
+    "url": "https://as-cdn28.top/p/W_DRYMYd8-bJZ_rf9721QNxDGGnVckluC9UvBvphablywuyeQUNXisdM6C_fLsAUVSgBYi_ljTIrLNv9MZ4q9clzpjt4zYEz6WX0ZOAnymM.css",
+    "status": 200
+  },
+  {
+    "type": "request",
+    "url": "https://ravok.buzz/hls/c3pGV1Y3ZlpORnI2Y3k2NDRFcVF0a2hUZ1htY3JYd3hVdG9ETlYxNnd2emwxUVBFUDZJZ2dDZk5mbnBUZmNLTHdKQ094d1NnWkFnUEtuSEVSQTRYc0grL1gxZWdkZDRWUTNjZVNpeUlZZW9jRWZSd0ZITDZPTXcxcWxJSFZ6akRJcGhOL3RtcjZldCt6Q1k3L1lVOGM2L21YcU5sY1dFL0lYOHJCRTEwWUdqTWFyRHRrS2EyZXhGMEhXMkZFbUtTVXZUcXNRODdJcittVzYxK08wVXh1RFloVlFJSzlVeENYSG16emlWeGNwUCtGNnowbmZ4NFFpSVh0SWVQamtqRW8rTXMxVzVjUjlyaFAxZkFHZzY1RHJoRUM5Q05LaTZPU0FDS2JzR1pUOEk9",
+    "resource": "xhr"
+  },
+  {
+    "type": "response",
+    "url": "https://ravok.buzz/hls/c3pGV1Y3ZlpORnI2Y3k2NDRFcVF0a2hUZ1htY3JYd3hVdG9ETlYxNnd2emwxUVBFUDZJZ2dDZk5mbnBUZmNLTHdKQ094d1NnWkFnUEtuSEVSQTRYc0grL1gxZWdkZDRWUTNjZVNpeUlZZW9jRWZSd0ZITDZPTXcxcWxJSFZ6akRJcGhOL3RtcjZldCt6Q1k3L1lVOGM2L21YcU5sY1dFL0lYOHJCRTEwWUdqTWFyRHRrS2EyZXhGMEhXMkZFbUtTVXZUcXNRODdJcittVzYxK08wVXh1RFloVlFJSzlVeENYSG16emlWeGNwUCtGNnowbmZ4NFFpSVh0SWVQamtqRW8rTXMxVzVjUjlyaFAxZkFHZzY1RHJoRUM5Q05LaTZPU0FDS2JzR1pUOEk9",
+    "status": 200
+  },
+  {
+    "type": "request",
+    "url": "https://as-cdn29.top/p/W_DRYMYd8-bJZ_rf9721QNxDGGnVckluC9UvBvphablywuyeQUNXisdM6C_fLsAUhmS1X_awJNmmm1kvhLGCUMXhgbYyVA5vQpHE6CLEACQ.woff",
+    "resource": "xhr"
+  },
+  {
+    "type": "response",
+    "url": "https://as-cdn29.top/p/W_DRYMYd8-bJZ_rf9721QNxDGGnVckluC9UvBvphablywuyeQUNXisdM6C_fLsAUhmS1X_awJNmmm1kvhLGCUMXhgbYyVA5vQpHE6CLEACQ.woff",
+    "status": 200
+  },
+  {
+    "type": "request",
+    "url": "https://as-cdn30.top/p/W_DRYMYd8-bJZ_rf9721QNxDGGnVckluC9UvBvphablywuyeQUNXisdM6C_fLsAUzdy5JscBIfsVBZv-ffdiGpRPAPVf_WKilRt_ZVcDxWc.js",
+    "resource": "xhr"
+  },
+  {
+    "type": "response",
+    "url": "https://as-cdn30.top/p/W_DRYMYd8-bJZ_rf9721QNxDGGnVckluC9UvBvphablywuyeQUNXisdM6C_fLsAUzdy5JscBIfsVBZv-ffdiGpRPAPVf_WKilRt_ZVcDxWc.js",
+    "status": 200
+  },
+  {
+    "type": "request",
+    "url": "https://as-cdn31.top/p/W_DRYMYd8-bJZ_rf9721QNxDGGnVckluC9UvBvphablywuyeQUNXisdM6C_fLsAU6g0pw81RXLOvN-JxE51oEODjRNdTFB3icr-hdUNHNNQ.css",
+    "resource": "xhr"
+  },
+  {
+    "type": "response",
+    "url": "https://as-cdn31.top/p/W_DRYMYd8-bJZ_rf9721QNxDGGnVckluC9UvBvphablywuyeQUNXisdM6C_fLsAU6g0pw81RXLOvN-JxE51oEODjRNdTFB3icr-hdUNHNNQ.css",
+    "status": 200
+  },
+  {
+    "type": "request",
+    "url": "https://as-cdn27.top/p/W_DRYMYd8-bJZ_rf9721QNxDGGnVckluC9UvBvphablywuyeQUNXisdM6C_fLsAU8c7e28dkseLXPU1zQxrm6eF8gUGWbB1Zisr30fblfqY.woff",
+    "resource": "xhr"
+  },
+  {
+    "type": "response",
+    "url": "https://as-cdn27.top/p/W_DRYMYd8-bJZ_rf9721QNxDGGnVckluC9UvBvphablywuyeQUNXisdM6C_fLsAU8c7e28dkseLXPU1zQxrm6eF8gUGWbB1Zisr30fblfqY.woff",
+    "status": 200
+  },
+  {
+    "type": "request",
+    "url": "https://as-cdn28.top/p/W_DRYMYd8-bJZ_rf9721QNxDGGnVckluC9UvBvphablywuyeQUNXisdM6C_fLsAUjAzzyYV3ALAvjO71ME0lmTojfQaLkMUdfi3VgcNhmhI.js",
+    "resource": "xhr"
+  },
+  {
+    "type": "response",
+    "url": "https://as-cdn28.top/p/W_DRYMYd8-bJZ_rf9721QNxDGGnVckluC9UvBvphablywuyeQUNXisdM6C_fLsAUjAzzyYV3ALAvjO71ME0lmTojfQaLkMUdfi3VgcNhmhI.js",
+    "status": 200
+  },
+  {
+    "type": "request",
+    "url": "https://as-cdn29.top/p/W_DRYMYd8-bJZ_rf9721QNxDGGnVckluC9UvBvphablywuyeQUNXisdM6C_fLsAU1PUWi01hRYx8_bQTQ27Bst_cV9xkvsQXsCHgzTXLayo.css",
+    "resource": "xhr"
+  },
+  {
+    "type": "response",
+    "url": "https://as-cdn29.top/p/W_DRYMYd8-bJZ_rf9721QNxDGGnVckluC9UvBvphablywuyeQUNXisdM6C_fLsAU1PUWi01hRYx8_bQTQ27Bst_cV9xkvsQXsCHgzTXLayo.css",
+    "status": 200
+  },
+  {
+    "type": "request",
+    "url": "https://as-cdn29.top/p/W_DRYMYd8-bJZ_rf9721QNxDGGnVckluC9UvBvphabm0-CC179BLjPr7ouubNIpzIgAlQJ3xUad2JcDEZo35kQ.woff",
+    "resource": "xhr"
+  },
+  {
+    "type": "request",
+    "url": "https://as-cdn30.top/p/W_DRYMYd8-bJZ_rf9721QNxDGGnVckluC9UvBvphablywuyeQUNXisdM6C_fLsAU23b-ogkIVW3bSSTmCHfVE14oM3FhH_gWdrfCJ858SO0.woff",
+    "resource": "xhr"
+  },
+  {
+    "type": "response",
+    "url": "https://as-cdn30.top/p/W_DRYMYd8-bJZ_rf9721QNxDGGnVckluC9UvBvphablywuyeQUNXisdM6C_fLsAU23b-ogkIVW3bSSTmCHfVE14oM3FhH_gWdrfCJ858SO0.woff",
+    "status": 200
+  },
+  {
+    "type": "response",
+    "url": "https://as-cdn29.top/p/W_DRYMYd8-bJZ_rf9721QNxDGGnVckluC9UvBvphabm0-CC179BLjPr7ouubNIpzIgAlQJ3xUad2JcDEZo35kQ.woff",
+    "status": 200
+  },
+  {
+    "type": "request",
+    "url": "https://as-cdn31.top/p/W_DRYMYd8-bJZ_rf9721QNxDGGnVckluC9UvBvphablywuyeQUNXisdM6C_fLsAU-xm6jcl3FY5WBDcrJAkYxwhZw26OtJCEL9lTpnTC3JA.js",
+    "resource": "xhr"
+  },
+  {
+    "type": "response",
+    "url": "https://as-cdn31.top/p/W_DRYMYd8-bJZ_rf9721QNxDGGnVckluC9UvBvphablywuyeQUNXisdM6C_fLsAU-xm6jcl3FY5WBDcrJAkYxwhZw26OtJCEL9lTpnTC3JA.js",
+    "status": 200
+  },
+  {
+    "type": "request",
+    "url": "https://as-cdn27.top/p/W_DRYMYd8-bJZ_rf9721QNxDGGnVckluC9UvBvphablywuyeQUNXisdM6C_fLsAUIQ1kCCWYoJy77JiAjbLaEY89jc2ziQbRZUcl2HGUsJY.css",
+    "resource": "xhr"
+  },
+  {
+    "type": "response",
+    "url": "https://as-cdn27.top/p/W_DRYMYd8-bJZ_rf9721QNxDGGnVckluC9UvBvphablywuyeQUNXisdM6C_fLsAUIQ1kCCWYoJy77JiAjbLaEY89jc2ziQbRZUcl2HGUsJY.css",
+    "status": 200
+  },
+  {
+    "type": "request",
+    "url": "https://as-cdn28.top/p/W_DRYMYd8-bJZ_rf9721QNxDGGnVckluC9UvBvphablywuyeQUNXisdM6C_fLsAUp_yx8pUq6Lidmi2al8R_lslobaWmjkjQwB8LaxhxruI.woff",
+    "resource": "xhr"
+  },
+  {
+    "type": "response",
+    "url": "https://as-cdn28.top/p/W_DRYMYd8-bJZ_rf9721QNxDGGnVckluC9UvBvphablywuyeQUNXisdM6C_fLsAUp_yx8pUq6Lidmi2al8R_lslobaWmjkjQwB8LaxhxruI.woff",
+    "status": 200
+  },
+  {
+    "type": "request",
+    "url": "https://as-cdn29.top/p/W_DRYMYd8-bJZ_rf9721QNxDGGnVckluC9UvBvphablywuyeQUNXisdM6C_fLsAUeHMTMkSPTDkrN2jhS8m1x0iBQ3RyLujhmlJFniQ3Ntk.js",
+    "resource": "xhr"
+  },
+  {
+    "type": "response",
+    "url": "https://as-cdn29.top/p/W_DRYMYd8-bJZ_rf9721QNxDGGnVckluC9UvBvphablywuyeQUNXisdM6C_fLsAUeHMTMkSPTDkrN2jhS8m1x0iBQ3RyLujhmlJFniQ3Ntk.js",
+    "status": 200
+  },
+  {
+    "type": "request",
+    "url": "https://as-cdn30.top/p/W_DRYMYd8-bJZ_rf9721QNxDGGnVckluC9UvBvphablywuyeQUNXisdM6C_fLsAUFXigVqhFi5HnKuHy-drb4J-fim-uagBt0pOevyw9TRw.css",
+    "resource": "xhr"
+  },
+  {
+    "type": "response",
+    "url": "https://as-cdn30.top/p/W_DRYMYd8-bJZ_rf9721QNxDGGnVckluC9UvBvphablywuyeQUNXisdM6C_fLsAUFXigVqhFi5HnKuHy-drb4J-fim-uagBt0pOevyw9TRw.css",
+    "status": 200
+  },
+  {
+    "type": "request",
+    "url": "https://as-cdn31.top/p/W_DRYMYd8-bJZ_rf9721QNxDGGnVckluC9UvBvphablywuyeQUNXisdM6C_fLsAUzAEltc5TYZXRQXbnciH9yZxj4b7NEIsrke9qe4ZoxOA.woff",
+    "resource": "xhr"
+  },
+  {
+    "type": "response",
+    "url": "https://as-cdn31.top/p/W_DRYMYd8-bJZ_rf9721QNxDGGnVckluC9UvBvphablywuyeQUNXisdM6C_fLsAUzAEltc5TYZXRQXbnciH9yZxj4b7NEIsrke9qe4ZoxOA.woff",
+    "status": 200
+  },
+  {
+    "type": "request",
+    "url": "https://as-cdn30.top/p/W_DRYMYd8-bJZ_rf9721QNxDGGnVckluC9UvBvphabm0-CC179BLjPr7ouubNIpzijzoayMhJNArbADd0THG8A.js",
+    "resource": "xhr"
+  },
+  {
+    "type": "response",
+    "url": "https://as-cdn30.top/p/W_DRYMYd8-bJZ_rf9721QNxDGGnVckluC9UvBvphabm0-CC179BLjPr7ouubNIpzijzoayMhJNArbADd0THG8A.js",
+    "status": 200
+  },
+  {
+    "type": "request",
+    "url": "https://as-cdn27.top/p/W_DRYMYd8-bJZ_rf9721QNxDGGnVckluC9UvBvphablywuyeQUNXisdM6C_fLsAU2BOvSdDaBJO5ySYGcvYnigpV5XaBzqDsPGJsyRlDvDE.js",
+    "resource": "xhr"
+  },
+  {
+    "type": "response",
+    "url": "https://as-cdn27.top/p/W_DRYMYd8-bJZ_rf9721QNxDGGnVckluC9UvBvphablywuyeQUNXisdM6C_fLsAU2BOvSdDaBJO5ySYGcvYnigpV5XaBzqDsPGJsyRlDvDE.js",
+    "status": 200
+  }
+]

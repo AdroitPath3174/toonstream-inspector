@@ -1,0 +1,22 @@
+{
+  "iframes": [],
+  "videos": [
+    {
+      "src": "blob:https://ravok.buzz/fa3ac463-209d-4385-97dd-8536bc670856",
+      "sources": []
+    }
+  ],
+  "links": [],
+  "scripts": [
+    "https://ssl.p.jwpcdn.com/player/v/8.33.1/jwpsrv.js",
+    "https://code.jquery.com/jquery-1.12.4.min.js",
+    "https://cdn.jsdelivr.net/npm/countup",
+    "https://ravok.buzz/player/assets/scripts.php?v=7",
+    "https://ravok.buzz/player/assets/remodal/remodal.min.js",
+    "https://ia.labraskulmet.com/rjKD1NuuAxrAB2e/aBaOB",
+    "https://ssl.p.jwpcdn.com/player/v/8.33.1/jwplayer.js",
+    "https://ravok.buzz/player/assets/jwplayer/subtitlemanager/SubtitleManager.js?v=4",
+    "https://ravok.buzz/ro_redirect.js",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+  ]
+}
