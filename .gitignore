@@ -1,0 +1,20 @@
+# Gradle
+.gradle/
+**/build/
+
+# Local machine configuration
+local.properties
+.idea/
+*.iml
+
+# Signing credentials — NEVER commit these
+*.jks
+*.keystore
+*.p12
+*.pfx
+signing*.base64
+
+# Temporary files
+*.tmp
+*.log
+.DS_Store
