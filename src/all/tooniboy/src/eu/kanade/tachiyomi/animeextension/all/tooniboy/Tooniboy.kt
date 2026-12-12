@@ -10,6 +10,8 @@ import eu.kanade.tachiyomi.animesource.model.SEpisode
 import eu.kanade.tachiyomi.animesource.model.Video
 import okhttp3.Request
 import okhttp3.Response
+import org.json.JSONObject
+import java.net.URLEncoder
 
 class Tooniboy : AnimeHttpSource() {
 
@@ -24,7 +26,7 @@ class Tooniboy : AnimeHttpSource() {
             .headers(headers)
             .build()
 
-    override fun popularAnimeParse(response: Response): AnimesPage {
+    private fun parseAnimeCards(response: Response): AnimesPage {
         val document = response.asJsoup()
 
         val animeList = document.select("article.post").mapNotNull { article ->
@@ -32,8 +34,8 @@ class Tooniboy : AnimeHttpSource() {
                 ?: return@mapNotNull null
 
             val image = article.selectFirst("img[src]")
-
             val animeUrl = link.absUrl("href")
+
             if (animeUrl.isBlank()) return@mapNotNull null
 
             SAnime.create().apply {
@@ -56,6 +58,9 @@ class Tooniboy : AnimeHttpSource() {
         return AnimesPage(animeList, false)
     }
 
+    override fun popularAnimeParse(response: Response): AnimesPage =
+        parseAnimeCards(response)
+
     override fun latestUpdatesRequest(page: Int): Request =
         popularAnimeRequest(page)
 
@@ -66,14 +71,46 @@ class Tooniboy : AnimeHttpSource() {
         page: Int,
         query: String,
         filters: AnimeFilterList,
-    ): Request =
-        Request.Builder()
-            .url("$baseUrl/?s=${query.replace(" ", "+")}")
+    ): Request {
+        val encodedQuery = URLEncoder.encode(query, "UTF-8")
+
+        return Request.Builder()
+            .url("$baseUrl/search/all?q=$encodedQuery")
             .headers(headers)
             .build()
+    }
 
-    override fun searchAnimeParse(response: Response): AnimesPage =
-        popularAnimeParse(response)
+    override fun searchAnimeParse(response: Response): AnimesPage {
+        val json = JSONObject(response.body?.string() ?: "{}")
+        val data = json.optJSONArray("data")
+            ?: return AnimesPage(emptyList(), false)
+
+        val animeList = mutableListOf<SAnime>()
+
+        for (i in 0 until data.length()) {
+            val item = data.optJSONObject(i) ?: continue
+
+            val title = item.optString("title")
+            val animePath = item.optString("url")
+
+            if (title.isBlank() || animePath.isBlank()) continue
+
+            val animeUrl = if (animePath.startsWith("http")) {
+                animePath
+            } else {
+                "$baseUrl${if (animePath.startsWith("/")) "" else "/"}$animePath"
+            }
+
+            animeList.add(
+                SAnime.create().apply {
+                    url = animeUrl
+                    this.title = title
+                },
+            )
+        }
+
+        return AnimesPage(animeList.distinctBy { it.url }, false)
+    }
 
     override fun animeDetailsRequest(anime: SAnime): Request =
         Request.Builder()
@@ -115,37 +152,106 @@ class Tooniboy : AnimeHttpSource() {
             .build()
 
     override fun episodeListParse(response: Response): List<SEpisode> {
-        val document = response.asJsoup()
+        val seriesUrl = response.request.url.toString()
+            .substringBefore("/season/")
 
-        return document.select("li article.episodes").mapNotNull { article ->
-            val link = article.selectFirst("a.lnk-blk")
-                ?: article.selectFirst("a[href*=/episode/]")
-                ?: return@mapNotNull null
+        val seasonUrls = mutableListOf<String>()
 
-            SEpisode.create().apply {
-                url = link.absUrl("href")
+        // Discover all seasons from the anime details page.
+        try {
+            val detailRequest = Request.Builder()
+                .url(seriesUrl)
+                .headers(headers)
+                .build()
 
-                name = article.selectFirst(".entry-title1")
-                    ?.text()
-                    ?.trim()
-                    ?: article.selectFirst(".num-epi")
-                        ?.text()
-                        ?.trim()
-                    ?: link.text().trim()
+            client.newCall(detailRequest).execute().use { detailResponse ->
+                if (detailResponse.isSuccessful) {
+                    val document = detailResponse.asJsoup()
 
-                val numberText = article.selectFirst(".num-epi")
-                    ?.text()
-                    ?.trim()
-                    ?: name
+                    document.select("a.season-btn[data-url]").forEach { button ->
+                        val seasonPath = button.attr("data-url").trim()
 
-                episode_number = Regex("""(\d+)x(\d+)""")
-                    .find(numberText)
-                    ?.groupValues
-                    ?.get(2)
-                    ?.toFloatOrNull()
-                    ?: 0f
+                        if (seasonPath.isNotBlank()) {
+                            val seasonUrl = if (seasonPath.startsWith("http")) {
+                                seasonPath
+                            } else {
+                                "$baseUrl${if (seasonPath.startsWith("/")) "" else "/"}$seasonPath"
+                            }
+
+                            seasonUrls.add(seasonUrl)
+                        }
+                    }
+                }
             }
-        }.reversed()
+        } catch (_: Exception) {
+            // Fall back to the season URL that Aniyomi requested.
+        }
+
+        if (seasonUrls.isEmpty()) {
+            seasonUrls.add(response.request.url.toString())
+        }
+
+        val allEpisodes = mutableListOf<SEpisode>()
+
+        // Fetch and parse each season separately.
+        seasonUrls.distinct().forEach { seasonUrl ->
+            try {
+                val seasonRequest = Request.Builder()
+                    .url(seasonUrl)
+                    .headers(headers)
+                    .build()
+
+                client.newCall(seasonRequest).execute().use { seasonResponse ->
+                    if (seasonResponse.isSuccessful) {
+                        val document = seasonResponse.asJsoup()
+
+                        document.select("li article.episodes").forEach { article ->
+                            val link = article.selectFirst("a.lnk-blk[href]")
+                                ?: article.selectFirst("a[href*=/episode/]")
+                                ?: return@forEach
+
+                            val episodeUrl = link.absUrl("href")
+                            if (episodeUrl.isBlank()) return@forEach
+
+                            val numberText = article.selectFirst(".num-epi")
+                                ?.text()
+                                ?.trim()
+                                ?: article.selectFirst(".entry-title1")
+                                    ?.text()
+                                    ?.trim()
+                                ?: ""
+
+                            val episodeName = article.selectFirst(".entry-title1")
+                                ?.text()
+                                ?.trim()
+                                ?.takeIf { it.isNotBlank() }
+                                ?: numberText
+                                    .takeIf { it.isNotBlank() }
+                                ?: link.text().trim()
+
+                            val episodeNumber = Regex("""(\d+)x(\d+)""")
+                                .find(numberText)
+                                ?.groupValues
+                                ?.get(2)
+                                ?.toFloatOrNull()
+                                ?: 0f
+
+                            allEpisodes.add(
+                                SEpisode.create().apply {
+                                    url = episodeUrl
+                                    name = episodeName
+                                    episode_number = episodeNumber
+                                },
+                            )
+                        }
+                    }
+                }
+            } catch (_: Exception) {
+                // Continue loading other seasons if one fails.
+            }
+        }
+
+        return allEpisodes.distinctBy { it.url }.reversed()
     }
 
     override fun videoListRequest(episode: SEpisode): Request =
