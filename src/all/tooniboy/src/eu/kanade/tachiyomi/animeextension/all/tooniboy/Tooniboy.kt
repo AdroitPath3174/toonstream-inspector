@@ -264,7 +264,7 @@ class Tooniboy : AnimeHttpSource() {
         val document = response.asJsoup()
         val videos = mutableListOf<Video>()
 
-        document.select(".aa-tbs-video iframe").forEach { iframe ->
+        document.select(".aa-tb iframe").forEach { iframe ->
             val videoUrl = iframe.absUrl("src")
                 .takeIf { it.isNotBlank() }
                 ?: iframe.attr("data-src")
@@ -282,7 +282,7 @@ class Tooniboy : AnimeHttpSource() {
             }
         }
 
-        document.select(".aa-tbs-video a[href]").forEach { link ->
+        document.select(".aa-tb a[href]").forEach { link ->
             val videoUrl = link.absUrl("href")
 
             if (
