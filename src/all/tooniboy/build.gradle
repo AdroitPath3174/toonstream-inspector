@@ -11,8 +11,8 @@ android {
         applicationId 'eu.kanade.tachiyomi.animeextension.all.tooniboy'
         minSdk 21
         targetSdk 35
-        versionCode 1
-        versionName '14.1'
+        versionCode 2
+        versionName '14.2'
 
         manifestPlaceholders = [
             appName: 'Aniyomi: Tooniboy',
