@@ -265,40 +265,118 @@ class Tooniboy : AnimeHttpSource() {
         val videos = mutableListOf<Video>()
 
         document.select(".aa-tb iframe").forEach { iframe ->
-            val videoUrl = iframe.absUrl("src")
-                .takeIf { it.isNotBlank() }
-                ?: iframe.attr("data-src")
+            val providerUrl = iframe.absUrl("src")
+                .ifBlank { iframe.attr("data-src") }
 
-            if (videoUrl.isNotBlank()) {
+            if (providerUrl.startsWith("http")) {
+                val providerHeaders = if (
+                    providerUrl.contains("vidmoly", ignoreCase = true)
+                ) {
+                    headers.newBuilder()
+                        .set("Referer", providerUrl)
+                        .build()
+                } else {
+                    headers
+                }
+
                 videos.add(
                     Video(
-                        videoUrl,
-                        iframe.attr("title").ifBlank {
-                            "Tooniboy Provider"
-                        },
-                        videoUrl,
+                        providerUrl,
+                        iframe.attr("title").ifBlank { "Tooniboy Provider" },
+                        "",
+                        providerHeaders,
                     ),
                 )
             }
         }
 
         document.select(".aa-tb a[href]").forEach { link ->
-            val videoUrl = link.absUrl("href")
+            val providerUrl = link.absUrl("href")
 
             if (
-                videoUrl.startsWith("http") &&
-                videos.none { it.url == videoUrl }
+                providerUrl.startsWith("http") &&
+                videos.none { it.url == providerUrl }
             ) {
                 videos.add(
                     Video(
-                        videoUrl,
+                        providerUrl,
                         link.text().trim().ifBlank { "Provider" },
-                        videoUrl,
+                        "",
+                        headers,
                     ),
                 )
             }
         }
 
-        return videos
+        return videos.distinctBy { it.url }
     }
+
+    override fun videoUrlParse(response: Response): String {
+        val document = response.asJsoup()
+        val pageUrl = response.request.url
+
+        if (pageUrl.host.contains("vidmoly", ignoreCase = true)) {
+            val scriptContent = document.html()
+            val sourcesIndex = scriptContent.indexOf("sources")
+            val fileIndex = if (sourcesIndex >= 0) {
+                scriptContent.indexOf("file", sourcesIndex)
+            } else {
+                -1
+            }
+
+            if (fileIndex < 0) {
+                throw Exception("Vidmoly HLS playlist not found")
+            }
+
+            val singleQuote = scriptContent.indexOf("'", fileIndex)
+            val doubleQuote = scriptContent.indexOf(34.toChar().toString(), fileIndex)
+
+            val quoteIndex = when {
+                singleQuote < 0 -> doubleQuote
+                doubleQuote < 0 -> singleQuote
+                else -> minOf(singleQuote, doubleQuote)
+            }
+
+            if (quoteIndex < 0) {
+                throw Exception("Vidmoly playlist URL not found")
+            }
+
+            val quote = scriptContent.substring(quoteIndex, quoteIndex + 1)
+            val urlStart = quoteIndex + 1
+            val urlEnd = scriptContent.indexOf(quote, urlStart)
+
+            if (urlEnd < 0) {
+                throw Exception("Vidmoly playlist URL is incomplete")
+            }
+
+            val rawUrl = scriptContent.substring(urlStart, urlEnd)
+            val playlistUrl = pageUrl.resolve(rawUrl)?.toString() ?: rawUrl
+
+            if (!playlistUrl.startsWith("https://") || !playlistUrl.contains(".m3u8")) {
+                throw Exception("Invalid Vidmoly HLS playlist URL")
+            }
+
+            return playlistUrl
+        }
+
+        val selectors = listOf(
+            "video source[src]",
+            "video[src]",
+            "meta[property=og:video]",
+            "meta[property=og:video:url]",
+            "meta[name=twitter:player:stream]",
+        )
+
+        for (selector in selectors) {
+            val element = document.selectFirst(selector) ?: continue
+            val attribute = if (element.tagName() == "meta") "content" else "src"
+            val mediaUrl = element.absUrl(attribute)
+                .ifBlank { element.attr(attribute) }
+
+            if (mediaUrl.startsWith("http")) return mediaUrl
+        }
+
+        throw Exception("Provider did not expose a standard video URL")
+    }
+
 }
