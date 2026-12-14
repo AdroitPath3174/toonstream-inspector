@@ -1,0 +1,13 @@
+ext {
+    extName = 'Utkarsh Technologies Streaming Private Limited'
+    extClass = '.Tooniboy'
+    extVersionCode = 1
+}
+
+apply from: "$rootDir/common.gradle"
+
+dependencies {
+    implementation(project(':lib:playlist-utils'))
+    implementation(project(':lib:streamwish-extractor'))
+    implementation(project(':lib:voe-extractor'))
+}
